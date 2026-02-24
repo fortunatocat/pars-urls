@@ -1,0 +1,12 @@
+.env
+.env.*
+*.csv
+*.txt
+*.log
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+!requirements.txt
+!.env.example
