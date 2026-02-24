@@ -36,7 +36,7 @@ Copy-Item .env.example .env
 XMLRIVER_USER_ID=your_user_id
 XMLRIVER_API_KEY=your_api_key
 XMLRIVER_BASE_URL=https://xmlriver.com/search/xml
-XMLRIVER_LR=213
+XMLRIVER_LR=
 XMLRIVER_LANGUAGE=
 XMLRIVER_COUNTRY_ID=
 XMLRIVER_LOC_ID=
